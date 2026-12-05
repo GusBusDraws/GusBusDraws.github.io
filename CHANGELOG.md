@@ -1,5 +1,12 @@
 # Change Log
 
+## 2026-12-04
+- Add embed preview with extra components for Discord
+- Add VFX page with embed components containing VFX IG link
+- Add GBS Network 88x31
+- Add 88x31s of s0mewhy, Slaton, and Evergreen
+- Update recent changes in home page sidebar
+
 ## 2026-11-09
 - Update format of Smallway index page
 - Add Casper's button to the Net Neighbors wall
