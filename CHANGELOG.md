@@ -2,6 +2,7 @@
 
 ## 2026-12-04
 - Add embed preview with extra components for Discord
+- Add VFX page with embed components containing VFX IG link
 
 ## 2026-11-09
 - Update format of Smallway index page
