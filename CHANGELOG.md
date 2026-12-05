@@ -3,6 +3,7 @@
 ## 2026-12-04
 - Add embed preview with extra components for Discord
 - Add VFX page with embed components containing VFX IG link
+- Add GBS Network 88x31
 
 ## 2026-11-09
 - Update format of Smallway index page
