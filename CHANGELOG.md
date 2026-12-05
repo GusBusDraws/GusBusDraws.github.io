@@ -1,5 +1,9 @@
 # Change Log
 
+## 2026-12-05
+- Replace embed images with `vhs-bot-wide.png`
+- Add an embed for the Smallweb Subway
+
 ## 2026-12-04
 - Add embed preview with extra components for Discord
 - Add VFX page with embed components containing VFX IG link
