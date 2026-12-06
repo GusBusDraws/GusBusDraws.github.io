@@ -18,7 +18,8 @@
     --console-text: #25b233;
     --console-trans: #105817;
     --console-hover: #ffffff;
-    --console-bg: #0a291c;
+    --console-bg: #010703;
+    --console-lo: #0E361B;
     --grey-bg: #6A7C8F;
 }
 
@@ -75,7 +76,7 @@ nav svg{
     width: 200px;
     height: 900px;
 
-    background-color: var(--console-bg);
+    background-color: var(--bg-color);
     box-shadow: -5px 0 5px rgba(0, 0, 0, 0.25);
     transition: 0.25s ease-out;
   }
@@ -129,11 +130,6 @@ h1, h2, h3 {
     color: var(--console-highlights);
 }
 
-h1 {
-    /* text-align: center; */
-}
-
-
 /* flexbox container */
 .container {
     display:flex;
@@ -179,7 +175,7 @@ h1 {
   }
   .container > .left-sidebar {
       /* left sidebar second (first in second row) */
-      order:-1; 
+      order:-1;
   }
   .container > .main-content {
       width:50%;
@@ -191,7 +187,7 @@ h1 {
 }
 
 .main-content {
-    background-color: var(--console-bg);
+    background-color: var(--bg-color);
 }
 
 .main-title {

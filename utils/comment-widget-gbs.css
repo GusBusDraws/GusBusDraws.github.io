@@ -53,36 +53,22 @@
         #c_rightButton - The right <button>
 */
 
-:root {
-    /* colors */
-    --bg-color: #03151a;
-    --console-highlights: #12f028;
-    --console-text: #25b233;
-    --console-trans: #105817;
-    --console-hover: #ffffff;
-    --console-bg: #0a291c;
-    --accent-1: #503469;
-    --accent-2: #332143;
-}
-
 /* Main */
 #c_widget {
     box-sizing: border-box;
-    height: 100%;
     overflow: auto;
     padding: 10px;
     /* background-image: url('sparkle-bg.gif'); F2U background provided by https://sadgrl.online/webmastery/downloads/tiledbgs */
     background-attachment: fixed;
-    font-family: 'Courier New';
+    font-family: 'Fira mono', monospace;
     font-size: 16px;
     color: var(--console-text);
 }
 
 #c_widget button, #c_widget input[type=submit] {
-    padding: 4px;
-    margin-top: 4px;
-    margin-right: 4px;
-    font-family: 'Courier New';
+    padding: 5px;
+    margin-top: 5px;
+    font-family: 'Fira mono', monospace;
     text-decoration: none;
 	text-align: center;
     text-transform: uppercase;
@@ -93,10 +79,12 @@
 #c_widget button:hover, #c_widget input[type=submit]:hover {
     outline: 2px solid var(--console-highlights);
 }
-#c_widget button:disabled, #c_widget input[type=submit]:disabled {opacity: 60%;}
+#c_widget button:disabled, #c_widget input[type=submit]:disabled {opacity: 0%;}
 #c_widget button:disabled:hover, #c_widget input[type=submit]:disabled:hover {
-    color: #B766FF;
-    border: 1px solid white;
+    border: 1px transparent var(--console-highlights);
+}
+#c_widget .c-replyButton {
+    margin-right: 5px;
 }
 
 /* Input section */
@@ -112,13 +100,13 @@
     color: var(--console-highlights);
     margin: -10px;
     margin-bottom: 10px;
-    padding: 5px;
+    padding: 20px;
     text-transform: uppercase;
-    font-style: italic;
+    font-style: normal;
     font-weight: bold;
-    text-align: right;
+    text-align: left;
     /* background-color: #2D0B52; */
-    background-color: var(--console-trans);
+    /* background-color: var(--console-trans); */
 }
 
 .c-inputWrapper {
@@ -126,12 +114,12 @@
     text-align: right;
 }
 .c-input {
-    padding: 4px;
+    padding: 10px;
     margin: 4px;
     color: var(--console-highlights);
     border: 1px solid var(--console-highlights);
 	outline: none;
-    background-color: var(--console-trans);
+    background-color: var(--bg-color);
 }
 .c-input:focus {
     border: 1px solid var(--console-highlights);
@@ -143,8 +131,8 @@
     resize: none;
 }
 #c_submitButton {
-    display: block; 
-    margin-left: auto; 
+    display: block;
+    margin-left: auto;
     margin-right: 0;
 }
 #c_replyingText {
@@ -155,7 +143,7 @@
 /* Comment section */
 .c-comment {
     margin-bottom: 15px;
-    padding: 10px;
+    padding: 20px;
     /* border: 2px solid white; */
     border: 2px solid var(--console-highlights);
     background-color: var(--console-bg);
@@ -209,16 +197,29 @@
 }
 
 /* Pagination */
-#c_pagination {text-align: center;}
+#c_pagination {
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+}
 .c-replyButton {
+    padding: 0px;
     margin-top: 10px;
-    margin-right: 4px;
 }
 .c-expandButton {
     margin-top: 10px;
     margin-left: 4px;
 }
 .c-paginationButton {
-    margin-right: 4px;
-    margin-left: 4px;
+    margin: 0px;
+    width: calc(50% - 5px);
 }
+#c_leftButton {
+    margin-right: 5px;
+    margin-left: 0px;
+}
+#c_rightButton {
+    margin-right: 0px;
+    margin-left: 5px;
+}
+
