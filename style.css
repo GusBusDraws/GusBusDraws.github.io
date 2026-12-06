@@ -120,6 +120,7 @@ nav svg{
 
 body{
     font-family: 'Fira Mono', monospace;
+    font-size: 20;
     margin: 0;
     padding: 0;
     background-color: var(--bg-color);
@@ -528,15 +529,16 @@ footer {
 }
 
 textarea {
-    background-color: var(--console-trans);
+    background-color: var(--bg-color);
     color: var(--console-highlights);
+    font-size: 14pt;
     /* outline: solid var(--console-highlights); */
     border: 1px solid var(--console-highlights);
     outline-color: var(--console-highlights);
     outline: 2px var(--console-highlights);
     width: 100%;
     height: 100px;
-    padding: 5px;
+    padding: 20px;
     margin: 5px;
     resize: vertical;
 }
@@ -544,6 +546,7 @@ textarea {
 .doodlebot select {
     /* display: block; */
     font-family: 'Fira mono', monospace;
+    font-size: 14pt;
     border: 1px solid var(--console-highlights);
     background-color: var(--console-trans);
     color: var(--console-highlights);
@@ -552,13 +555,10 @@ textarea {
     width: 50%;
 }
 
-.doodlebot select option:hover{
-    background-color: #1BA1E2 !important;
-}
-
 .doodlebot button {
     /* display: block; */
     font-family: 'Fira mono', monospace;
+    font-size: 14pt;
     border: 1px solid var(--console-highlights);
     background-color: var(--console-trans);
     color: var(--console-highlights);

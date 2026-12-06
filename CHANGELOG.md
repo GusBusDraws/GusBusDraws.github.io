@@ -5,6 +5,7 @@
 - Add an embed for the Smallweb Subway
 - Make background completely black
 - Adjust comment widget style to be more consistent with the rest of the site
+- Update DoodleBot page style
 
 ## 2026-12-04
 - Add embed preview with extra components for Discord
