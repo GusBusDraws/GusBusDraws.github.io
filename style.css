@@ -21,6 +21,8 @@
     --console-bg: #010703;
     --console-lo: #0E361B;
     --grey-bg: #6A7C8F;
+    --discord-bg: #1a1a1e;
+    font-size: 16pt;
 }
 
 *{
@@ -225,7 +227,8 @@ h1, h2, h3 {
 
 .tile ul {
   list-style-position: inside;
-  padding-left: 2em;
+  padding-left: 2rem;
+  padding-right: 1rem;
   text-indent: -1em;
 }
 
@@ -446,6 +449,63 @@ h1, h2, h3 {
     padding: 10px;
     width: 50px;
     align-items: center;
+}
+
+p code {
+  background-color: var(--discord-bg);
+  color: #888;
+}
+
+.code-block {
+  box-sizing: border-box;
+  border-right: 0.5rem solid transparent;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  counter-reset:  line-number calc(var(--start-line, 1) - 1);
+  background-color: var(--discord-bg);
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-left: 3rem;
+  /* Using a grid display makes it so the highlighted lines go all the way to the end of the longest line in the code-block*/
+  display: grid;
+  grid-auto-columns: max-content;
+  grid-auto-flow: row;
+}
+
+.code-block code {
+  display: block;
+  min-width: 100%;
+  box-sizing: border-box;
+  counter-increment: line-number;
+  position: relative;
+  font-size: 1rem;
+  white-space: pre;
+}
+
+.code-block code::before {
+  content: counter(line-number); /* Display the current count */
+  position: absolute;
+  left: -3em; /* Position number in the padding area */
+  margin-right: 1em;
+  text-align: right;
+  width: 2em;
+  color: #888; /* Styling for the numbers */
+  user-select: none; /* Prevents numbers from being selected during copy/paste */
+}
+
+.code-block code.highlight {
+  background-color: var(--console-text);
+  color: var(--discord-bg);
+}
+
+.code-block code.highlight-red {
+  background-color: #ca1619;
+  color: var(--discord-bg);
+}
+
+.code-block code.highlight-blue {
+  background-color: #2528b2;
+  color: var(--discord-bg);
 }
 
 .right-sidebar,

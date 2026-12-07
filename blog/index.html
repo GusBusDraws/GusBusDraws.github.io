@@ -78,7 +78,7 @@
         function render() {
           const blogPreviews = document.getElementById('blog-previews');
           const pageInfo = document.getElementById('pageInfo');
-          
+
           // Slice data for current page
           const start = (currentPage - 1) * itemsPerPage;
           const end = start + itemsPerPage;
@@ -87,7 +87,7 @@
           // Add paginated blog preview to blogPreviews div
           blogPreviews.innerHTML = paginatedItems.map(item => `${item}`).join('');
           // pageInfo.innerText = `Page ${currentPage} of ${Math.ceil(data.length / itemsPerPage)}`;
-          
+
           // Disable buttons at boundaries
           const isFirstPage = currentPage === 1;
           const isLastPage = end >= data.length;
@@ -129,6 +129,39 @@
             // </div>
             // `,
 
+            `
+            <div class="tile-project">
+              <h2>
+                <a href="/blog/link-preview-embeds/">
+                  Link Preview Embeds for Your Website
+                </a>
+              </h2>
+              <em>
+                Published Sun, 06 Dec 2026
+              </em>
+              <div class="tile-project-content">
+                <div class="tile-project-img-container">
+                  <a href="/blog/link-preview-embeds/">
+                    <img
+                  src="https://lh3.googleusercontent.com/d/1Fn9_FbJZSuiFl4oNhQW7BIC7an6uCKHx"
+                      alt="A screenshot of a link preview embed on Discord
+                        showing some internal link buttons">
+                    </img>
+                  </a>
+                </div>
+                <div class="tile-project-p-container">
+                  <p>
+                    In this post, I go over the basics of adding some formatting
+                    to your website to make embedded link previews show up
+                    when your links are shared on social media and messaging
+                    apps. I also go into detail about to make embeds extra pretty
+                    and useful when shared on Discord!
+                  </p>
+                </div>
+              </div>
+              </br>
+            </div>
+            `,
             `
             <div class="tile-project">
               <h2>
@@ -226,7 +259,37 @@
               </br>
             </div>
             `,
-
+            `
+            <div class="tile-project">
+              <h2>
+                <a href="/blog/cambodia-ii-siem-reap/">
+                  Cambodia II: Siem Reap and Angkor
+                </a>
+              </h2>
+              <em>
+                Published Tue, Jun 30 2026
+              </em>
+              <div class="tile-project-content">
+                <div class="tile-project-img-container">
+                  <a href="/blog/cambodia-ii-siem-reap/">
+                    <img
+                  src="https://lh3.googleusercontent.com/d/17uL4YJbfH-9D76AvVxeQq4xDwjE5lVPS"
+                      alt="A photo of two motorbikes with five monkeys hanging out on
+                      and around the bikes, one monkey chewing on one of mirrors">
+                    </img>
+                  </a>
+                </div>
+                <div class="tile-project-p-container">
+                  <p>
+                    The second half of our time in Cambodia!
+                    We visited Siem Reap and the temples of the Angkor complex.
+                    Lots of interesting ruins and monkeys too!
+                  </p>
+                </div>
+              </div>
+              </br>
+            </div>
+            `,
             `
             <div class="tile-project">
               <h2>
@@ -235,7 +298,7 @@
                 </a>
               </h2>
               <em>
-                Published Wed, June 10 2026
+                Published Wed, Jun 10 2026
               </em>
               <div class="tile-project-content">
                 <div class="tile-project-img-container">

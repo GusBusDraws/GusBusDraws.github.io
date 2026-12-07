@@ -1,16 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>Gus Bus Blog</title>
   <description>Updates and art!</description>
   <link>https://gusbus.space</link>
   <lastBuildDate>
-    Wed, 10 Jun 2026 12:30:00 -0600
+    Sun, 06 Dec 2026 20:30:00 -0700
   </lastBuildDate>
   <ttl>1440</ttl>
 
   <!-- Above this is the header, below are the articles -->
-  
+  <item>
+    <title>
+      Link Preview Embeds for Your Website
+    </title>
+    <description>
+      In this post, I go over the basics of adding some formatting
+      to your website to make embedded link previews show up
+      when your links are shared on social media and messaging
+      apps. I also go into detail about to make embeds extra pretty
+      and useful when shared on Discord!
+    </description>
+    <link>https://gusbus.space/blog/link-preview-embeds</link>
+    <media:content url="https://lh3.googleusercontent.com/d/1Fn9_FbJZSuiFl4oNhQW7BIC7an6uCKHx" medium="image"/>
+    <pubDate>
+      Sun, 06 Dec 2026 20:30:00 -0700
+    </pubDate>
+  </item>
+
   <item>
     <title>
       Cambodia II: Siem Reap and Angkor
@@ -25,7 +42,7 @@
       Tue, 30 Jun 2026 12:30:00 -0600
     </pubDate>
   </item>
-  
+
   <item>
     <title>
       Cambodia I: Capital to Coast
@@ -43,7 +60,7 @@
       Wed, 10 Jun 2026 12:30:00 -0600
     </pubDate>
   </item>
-  
+
   <item>
     <title>
       Boulder Zine Fest 2026
