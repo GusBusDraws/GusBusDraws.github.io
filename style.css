@@ -131,10 +131,12 @@ body{
 
 h1, h2, h3 {
     color: var(--console-highlights);
+    text-align: center;
 }
 
 /* flexbox container */
 .container {
+    font-size: 10pt;
     display:flex;
     flex-wrap:wrap;
 }
@@ -227,9 +229,13 @@ h1, h2, h3 {
 
 .tile ul {
   list-style-position: inside;
-  padding-left: 2rem;
-  padding-right: 1rem;
+  padding-left: 2em;
+  padding-right: 2em;
   text-indent: -1em;
+}
+
+.tile ul li {
+  margin-top: 0.25em;
 }
 
 .tile ol {
@@ -263,10 +269,6 @@ h1, h2, h3 {
   padding-right: 20px;
   text-align: justify;
   margin: 10px;
-}
-
-.tile-project h2 {
-  text-align: left;
 }
 
 .tile-project-content {
@@ -478,7 +480,6 @@ p code {
   box-sizing: border-box;
   counter-increment: line-number;
   position: relative;
-  font-size: 1rem;
   white-space: pre;
 }
 
@@ -561,6 +562,9 @@ footer {
 
 /* desktop breakpoint */
 @media (min-width:1024px) {
+    .container {
+        font-size: 16pt;
+    }
     .container > .header {
         order:-2; /* header first */
     }
@@ -574,6 +578,9 @@ footer {
     .container > .left-sidebar,
     .container > .right-sidebar {
         width:25%;
+    }
+    .tile h1, .tile h2, .tile h3 {
+        text-align: left;
     }
 }
 
