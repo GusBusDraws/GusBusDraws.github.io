@@ -1,8 +1,15 @@
 # Change Log
 
+## 2026-12-06
+- Add [Link Preview Embeds](/blog/link-preview-embeds/) blog post
+- Add [gemmieow.com](https://gemmiewow.com) and [mouse.place](https://mouse.place) buttons
+
 ## 2026-12-05
 - Replace embed images with `vhs-bot-wide.png`
 - Add an embed for the Smallweb Subway
+- Make background completely black
+- Adjust comment widget style to be more consistent with the rest of the site
+- Update DoodleBot page style
 
 ## 2026-12-04
 - Add embed preview with extra components for Discord
