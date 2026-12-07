@@ -2,6 +2,7 @@
 
 ## 2026-12-06
 - Add [Link Preview Embeds](/blog/link-preview-embeds/) blog post
+- Add [gemmieow.com](https://gemmiewow.com) and [mouse.place](https://mouse.place) buttons
 
 ## 2026-12-05
 - Replace embed images with `vhs-bot-wide.png`
