@@ -136,7 +136,7 @@ h1, h2, h3 {
 
 /* flexbox container */
 .container {
-    font-size: 10pt;
+    font-size: 12pt;
     display:flex;
     flex-wrap:wrap;
 }
@@ -579,8 +579,11 @@ footer {
     .container > .right-sidebar {
         width:25%;
     }
-    .tile h1, .tile h2, .tile h3 {
+    h1, h2, h3 {
         text-align: left;
+    }
+    .main-title h1, .main-title h2, .main-title h3 {
+        text-align: center;
     }
 }
 
